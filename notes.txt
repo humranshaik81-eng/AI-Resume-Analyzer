@@ -1,0 +1,2 @@
+Today I learned File Handling.
+I am building AI Resume Analyzer.
